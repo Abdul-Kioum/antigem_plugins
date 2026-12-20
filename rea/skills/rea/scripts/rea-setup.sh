@@ -64,7 +64,7 @@ else
 fi
 NODE_MAJOR=24
 NVM_VERSION=v0.40.3
-JADX_VERSION=0.7.1
+JADX_VERSION=0.8.0
 JADX_JAR="jadx-headless-mcp-$JADX_VERSION-all.jar"
 JADX_URL="https://github.com/1013503897/jadx-headless-mcp/releases/download/v$JADX_VERSION/$JADX_JAR"
 APKTOOL_FALLBACK=3.0.3
